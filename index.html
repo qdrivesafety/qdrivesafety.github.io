@@ -1,59 +1,86 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Q Drive Safety – Cảnh báo ngủ gật cho tài xế</title>
-<meta name="description" content="Q Drive Safety: cảnh báo ngủ gật kể cả khi không có internet, tự gửi SMS SOS kèm vị trí khi va chạm hoặc ngủ gật. Miễn phí cho tài xế.">
-<meta property="og:title" content="Q Drive Safety – Cảnh báo ngủ gật">
-<meta property="og:description" content="Trợ lý lái xe an toàn cho tài xế Việt. Miễn phí.">
+<meta name="description" content="Q Drive Safety: cảnh báo ngủ gật kể cả khi không có internet, tự gửi SMS SOS kèm vị trí khi va chạm hoặc ngủ gật quá 15 giây. Miễn phí.">
+<meta property="og:title" content="Q Drive Safety – Cảnh báo ngủ gật"><meta property="og:description" content="Trợ lý lái xe an toàn cho tài xế Việt. Miễn phí."><meta property="og:image" content="https://lh3.googleusercontent.com/d/10ikS2pmQrEr72er9W1f9GgK7L6F714fc=w900">
 <style>
-:root{--ink:#0c2036;--gold:#ffcb23;--mint:#64ebc1;--cool:#bacddd;--card:#11263a}
-*{box-sizing:border-box}
-body{margin:0;background:var(--ink);color:#fff;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.wrap{max-width:560px;margin:auto;padding:22px 18px 40px}
-.top{display:flex;align-items:center;gap:14px}
-.ic svg{width:72px;height:72px;border-radius:50%;box-shadow:0 4px 18px rgba(255,203,35,.35);display:block}
-h1{font-size:26px;line-height:1.15;margin:0}
-h1 small{display:block;color:var(--gold);font-size:17px;margin-top:4px}
-.free{display:inline-block;margin-top:16px;background:rgba(100,235,193,.15);color:var(--mint);font-weight:700;font-size:13px;padding:4px 10px;border-radius:99px;letter-spacing:.08em}
-.lead{color:var(--cool);margin:14px 0 18px}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;border-radius:16px;background:var(--gold);color:var(--ink);font-weight:800;font-size:18px;text-decoration:none;box-shadow:0 6px 20px rgba(255,203,35,.3)}
-.btn:active{transform:scale(.98)}
-.ver{text-align:center;color:var(--cool);font-size:13px;margin:8px 0 26px}
-h2{font-size:19px;margin:28px 0 10px}
-.f{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:14px;padding:13px;margin:9px 0}
-.f.big{border:1.5px solid var(--c)}
-.f b{display:block;font-size:16px}
-.f span{color:var(--cool);font-size:14px}
-.dot{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--ink);font-size:15px}
-ol{padding-left:20px;color:#e5eef7}
-ol li{margin:7px 0}
-.note{background:rgba(255,203,35,.1);border-left:3px solid var(--gold);padding:10px 12px;border-radius:8px;color:#ffe9a8;font-size:14px}
-.req{color:var(--cool);font-size:14px}
-footer{margin-top:34px;text-align:center;color:var(--cool);font-size:14px}
-footer a{color:var(--gold);font-weight:700;text-decoration:none}
-</style>
-</head>
-<body><div class="wrap">
-<div class="top"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"> <circle cx="54" cy="54" r="54" fill="#FFCB23"/> <g transform="translate(20,21) scale(0.66)"> <path fill="#0C2036" d="M14,48 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/> <path fill="#0C2036" d="M58,64 L74,64 L88,82 Q90,85 86,85 L73,85 Z"/> <path fill="#FFCB23" d="M20,48 Q47.5,11 76,48 Q47.5,85 20,48Z"/> <path fill="#0C2036" d="M35.3,48 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 Z"/> <path fill="#FFCB23" d="M48.7,43.1 a3.9,3.9 0 1,0 7.8,0 a3.9,3.9 0 1,0 -7.8,0 Z"/> </g></svg></span><h1>Q Drive Safety<small>Cảnh báo ngủ gật cho tài xế</small></h1></div>
-<span class="free">MIỄN PHÍ</span>
-<p class="lead">Trợ lý lái xe an toàn cho tài xế Việt. Camera điện thoại theo dõi mắt tài xế, báo ngay khi buồn ngủ, chạy được <b>cả khi không có internet</b>.</p>
-<a class="btn" id="dl" href="https://drive.usercontent.google.com/download?id=1Y-XHyr3BW5rx4i5RorbVXjsSs101ra1T&export=download&confirm=t">⬇ Tải bản mới nhất</a>
-<div class="ver">Phiên bản <span id="v">0.6.6</span> • Android 8.0 trở lên • ~66 MB</div>
-<h2>Tính năng đặc biệt</h2>
-<div class="f big" style="--c:var(--gold)"><div class="dot" style="background:var(--gold)">Zz</div><div><b>1. Cảnh báo ngủ gật, kể cả khi không có internet</b><span>Camera theo dõi mắt, ngáp, gật đầu. Báo ngay bằng giọng nói tiếng Việt và chuông.</span></div></div>
-<div class="f big" style="--c:#ff6b6b"><div class="dot" style="background:#ff6b6b">SOS</div><div><b>2. SOS tự gửi SMS cho người thân</b><span>Khi va chạm mạnh hoặc tài xế ngủ gật quá 15 giây, hệ thống tự gửi kèm vị trí GPS, link Google Maps và hình ảnh lúc tài xế ngủ gật. Có đếm ngược để kịp hủy nếu báo nhầm.</span></div></div>
-<div class="f"><div class="dot" style="background:#6fb6ff">!</div><div><b>3. Nhắc mất tập trung và dây an toàn</b><span>Nhìn điện thoại, quay đi lâu hay chưa thắt dây an toàn: app nhắc ngay.</span></div></div>
-<div class="f"><div class="dot" style="background:var(--mint)">👍</div><div><b>4. Điều khiển bằng giọng nói và cử chỉ tay</b><span>Nói “Tôi ổn” hoặc giơ ngón cái để tắt báo, xòe tay để gọi SOS. Không cần chạm vào điện thoại.</span></div></div>
-<div class="f"><div class="dot" style="background:#c9a6ff">GPS</div><div><b>Lưu hành trình</b><span>Xem lại quãng đường, thời gian lái và số lần cảnh báo của từng chuyến.</span></div></div>
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:#0c2036;color:#fff;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.app{max-width:480px;margin:auto;padding-bottom:84px}
+.page{min-height:100svh;display:flex;flex-direction:column}
+.hero{position:relative;height:min(62vw,300px);background:#081828 url(https://lh3.googleusercontent.com/d/10ikS2pmQrEr72er9W1f9GgK7L6F714fc=w900) center 30%/cover}
+.hero.h2{height:min(70vw,330px)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#08182870,#08182800 35%,#08182890 70%,#0c2036)}
+.hero>*{position:relative;z-index:1}
+.brand{position:absolute;top:16px;left:16px;display:flex;align-items:center;gap:8px;font-weight:700;font-size:19px;text-shadow:0 1px 4px #0c2036}
+.h2 .brand{left:auto;right:18px}
+.copy{position:absolute;bottom:6px;left:18px;right:18px}
+.h2 .copy{text-align:right}
+.free{display:inline-block;background:#ffcb23;color:#0c2036;font-weight:800;font-size:11px;letter-spacing:.1em;padding:3px 8px;border-radius:6px}
+.h2 .free{background:none;color:#ffcb23;padding:0;letter-spacing:.13em}
+.t{font-weight:800;font-size:25px;letter-spacing:-.03em;line-height:1.12;margin-top:6px;text-shadow:0 1px 3px #0c2036}
+.y{color:#ffcb23}.vn{font-size:14px;color:#e5eef7;margin-top:7px}
+.sec{padding:8px 16px 0}
+.big{display:flex;gap:14px;align-items:center;border-radius:18px;padding:14px;margin-bottom:10px;position:relative}
+.b1{background:linear-gradient(120deg,#3a2c05,#17283a 70%);border:1.5px solid #ffcb23}
+.b2{background:linear-gradient(120deg,#3f1418,#17283a 70%);border:1.5px solid #ff6b6b}
+.ic{flex:none;width:60px;height:60px;border-radius:16px;display:grid;place-items:center;color:#0c2036;font-weight:900;font-size:20px}
+.num{position:absolute;top:10px;right:14px;font-weight:800;font-size:13px}
+.big h3{margin:0;font-size:18px;line-height:1.2;padding-right:24px}
+.big p{margin:5px 0 0;font-size:13px;color:#d3dfea;line-height:1.4}.big p b{color:#fff}
+.tag{display:inline-block;margin-top:7px;font-size:12px;font-weight:700;padding:3px 8px;border-radius:20px;color:#0c2036}
+.row{display:flex;gap:10px}
+.sm{flex:1;background:#13283c;border-radius:16px;padding:12px;position:relative}
+.sm .ic{width:42px;height:42px;border-radius:12px;font-size:20px}
+.sm h4{margin:9px 0 0;font-size:14.5px;line-height:1.22}
+.sm p{margin:5px 0 0;font-size:12px;color:#bacddd;line-height:1.35}
+.sm .num{top:12px;right:12px}
+.hint{margin-top:auto;padding:16px 0 8px;text-align:center;color:#ffcb23;font-weight:700;font-size:14px;text-decoration:none;display:block}
+.hint i{display:block;font-style:normal;font-size:22px;line-height:1}
+.sep{height:6px;background:#06121f}
+.tb{padding:0 18px}
+table{width:100%;border-collapse:collapse}
+th{font-size:12px;color:#bacddd;padding:8px 2px;line-height:1.25;border-bottom:1px solid #355164}
+th:first-child{text-align:left;font-size:15px;color:#fff}
+td{font-size:13px;padding:8px 0;border-top:1px solid #1d3244}
+td.k{text-align:center;color:#64ebc1;font-weight:700;font-size:18px}
+td.w{text-align:center;color:#ffcb23;font-weight:700;font-size:11px}
+.delay{color:#ffcb23;font-weight:700;font-size:13px;margin:12px 0 6px}
+.det,.req{color:#bacddd;font-size:13px;line-height:1.45}
+h2{font-size:18px;margin:26px 0 8px}
+ol{padding-left:20px;color:#e5eef7;font-size:15px}ol li{margin:6px 0}
+.note{background:rgba(255,203,35,.1);border-left:3px solid #ffcb23;padding:10px 12px;border-radius:8px;color:#ffe9a8;font-size:14px}
+footer{margin:26px 0 10px;text-align:center;color:#bacddd;font-size:14px}footer a{color:#ffcb23;font-weight:700;text-decoration:none}
+.dl{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:linear-gradient(#0c203600,#0c2036 30%)}
+.btn{max-width:448px;margin:auto;display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:56px;border-radius:15px;background:#ffcb23;color:#0c2036;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 6px 20px rgba(255,203,35,.3)}
+.btn small{font-weight:600;font-size:11.5px;opacity:.75}
+</style></head><body><div class="app">
+<section class="page" id="trang1">
+<div class="hero"><div class="brand"><svg width="30" height="30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"> <circle cx="54" cy="54" r="54" fill="#FFCB23"/> <g transform="translate(20,21) scale(0.66)"> <path fill="#0C2036" d="M14,48 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/> <path fill="#0C2036" d="M58,64 L74,64 L88,82 Q90,85 86,85 L73,85 Z"/> <path fill="#FFCB23" d="M20,48 Q47.5,11 76,48 Q47.5,85 20,48Z"/> <path fill="#0C2036" d="M35.3,48 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 Z"/> <path fill="#FFCB23" d="M48.7,43.1 a3.9,3.9 0 1,0 7.8,0 a3.9,3.9 0 1,0 -7.8,0 Z"/> </g></svg>Q Drive Safety</div>
+<div class="copy"><span class="free">MIỄN PHÍ</span><div class="t">Trợ lý lái xe an toàn<br>cho tài xế Việt</div></div></div>
+<div class="sec">
+<div class="big b1"><span class="num" style="color:#ffcb23">01</span><div class="ic" style="background:#ffcb23">Zz</div>
+<div><h3>Cảnh báo ngủ gật</h3><p>Camera theo dõi mắt, ngáp, gật đầu. Báo ngay bằng giọng nói và chuông.</p><span class="tag" style="background:#ffcb23">Chạy cả khi không có internet</span></div></div>
+<div class="big b2"><span class="num" style="color:#ff8a8a">02</span><div class="ic" style="background:#ff6b6b;font-size:16px">SOS</div>
+<div><h3>SOS tự gửi SMS cho người thân</h3><p>Khi <b>va chạm mạnh</b> hoặc tài xế <b>ngủ gật quá 15 giây</b>, hệ thống tự gửi kèm vị trí GPS, link Google Maps và hình ảnh lúc tài xế ngủ gật. Có đếm ngược để kịp hủy nếu báo nhầm.</p><span class="tag" style="background:#ff6b6b">Chỉ cần sóng SIM</span></div></div>
+<div class="row">
+<div class="sm"><span class="num" style="color:#6fb6ff">03</span><div class="ic" style="background:#6fb6ff">!</div><h4>Nhắc mất tập trung &amp; dây an toàn</h4><p>Nhìn điện thoại, quay đi lâu hay chưa thắt dây: app nhắc ngay.</p></div>
+<div class="sm"><span class="num" style="color:#64ebc1">04</span><div class="ic" style="background:#64ebc1">👍</div><h4>Điều khiển bằng giọng nói &amp; cử chỉ tay</h4><p>Nói “Tôi ổn” hoặc giơ ngón cái để tắt báo, xòe tay để gọi SOS.</p></div>
+</div></div>
+<a class="hint" href="#trang2">Kéo xuống xem bảng tính năng<i>⌄</i></a>
+</section>
+<div class="sep"></div>
+<section id="trang2">
+<div class="hero h2"><div class="brand"><svg width="30" height="30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"> <circle cx="54" cy="54" r="54" fill="#FFCB23"/> <g transform="translate(20,21) scale(0.66)"> <path fill="#0C2036" d="M14,48 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/> <path fill="#0C2036" d="M58,64 L74,64 L88,82 Q90,85 86,85 L73,85 Z"/> <path fill="#FFCB23" d="M20,48 Q47.5,11 76,48 Q47.5,85 20,48Z"/> <path fill="#0C2036" d="M35.3,48 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 Z"/> <path fill="#FFCB23" d="M48.7,43.1 a3.9,3.9 0 1,0 7.8,0 a3.9,3.9 0 1,0 -7.8,0 Z"/> </g></svg>Q Drive Safety</div>
+<div class="copy"><span class="free">MIỄN PHÍ</span><div class="t">Cảnh báo ngủ gật</div><div class="t y" style="margin-top:0">kể cả khi mất internet</div><div class="vn">Trợ lý lái xe an toàn cho người Việt</div></div></div>
+<div class="tb"><table><tr><th>Tính năng</th><th>Internet<br>+ sóng SIM</th><th>Chỉ có<br>sóng SIM</th><th>Mất cả<br>hai</th></tr><tr><td>Cảnh báo ngủ gật</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Nhắc khi mất tập trung</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Cảnh báo cầm điện thoại</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Nhắc thắt dây an toàn</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Nhắc nghỉ khi lái lâu</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Cảnh báo bằng giọng nói</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>SOS bằng xòe tay</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Hủy báo bằng ngón cái</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Hủy báo bằng câu “Tôi ổn”</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Định vị GPS</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Lưu hành trình</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>Lưu ảnh trên máy</td><td class=k>✓</td><td class=k>✓</td><td class=k>✓</td></tr><tr><td>SOS va chạm: SMS + vị trí</td><td class=k>✓</td><td class=k>✓</td><td class=w>Chờ</td></tr><tr><td>SOS ngủ gật quá 15 giây: SMS + vị trí</td><td class=k>✓</td><td class=k>✓</td><td class=w>Chờ</td></tr><tr><td>Link Google Maps trong SMS</td><td class=k>✓</td><td class=k>✓</td><td class=w>Chờ</td></tr><tr><td>Gửi ảnh lúc ngủ gật / va chạm</td><td class=k>✓</td><td class=w>Chờ</td><td class=w>Chờ</td></tr></table>
+<div class="delay">Chờ tối đa 1 giờ để thử gửi lại khi có kết nối.</div>
+<div class="det">Cần bật SOS trước chuyến. SMS có thể tính cước. GPS cần bắt được tín hiệu. Camera cần thấy rõ mắt.</div>
 <h2>Cách cài đặt</h2>
-<ol>
-<li>Bấm <b>Tải bản mới nhất</b> ở trên.</li>
-<li>Mở file vừa tải. Nếu máy hỏi, chọn <b>Cho phép cài ứng dụng từ nguồn này</b>.</li>
-<li>Bấm <b>Cài đặt</b> rồi <b>Mở</b>. Cho phép camera, thông báo và vị trí.</li>
-</ol>
-<p class="note">Đã có app? Vào đây tải bản mới và cài đè lên, dữ liệu cũ vẫn giữ nguyên. Trong app: bấm biểu tượng góc trái → <b>Cập nhật phần mềm</b>.</p>
+<ol><li>Bấm <b>Tải bản mới nhất</b> ở dưới.</li><li>Nếu hiện trang cảnh báo của Google, bấm <b>Vẫn tải xuống</b>.</li><li>Mở file vừa tải. Nếu máy hỏi, chọn <b>Cho phép cài ứng dụng từ nguồn này</b>.</li><li>Bấm <b>Cài đặt</b> rồi <b>Mở</b>. Cho phép camera, thông báo và vị trí.</li></ol>
+<p class="note">Đã có app? Tải bản mới và cài đè lên, dữ liệu cũ vẫn giữ nguyên. Trong app: bấm biểu tượng góc trái → <b>Cập nhật phần mềm</b>.</p>
 <p class="req">Cần Android 8.0 trở lên, có camera trước, nên có RAM từ 4 GB. Gắn điện thoại cố định trên táp-lô, camera hướng vào mặt tài xế. Chỉ thao tác khi xe đã dừng.</p>
 <footer>Tư vấn và hỗ trợ: <a href="tel:0929646999">0929 646 999</a><br>Q Drive Safety</footer>
-</div></body></html>
+</div></section></div>
+<div class="dl"><a class="btn" id="dl" href="https://drive.usercontent.google.com/download?id=1Y-XHyr3BW5rx4i5RorbVXjsSs101ra1T&export=download&confirm=t">⬇ Tải bản mới nhất<small>Phiên bản <span id="v">0.6.6</span> • Android 8.0+ • ~66 MB</small></a></div>
+</body></html>

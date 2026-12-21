@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Q Drive Safety – Cảnh báo ngủ gật cho tài xế</title>
-<meta name="description" content="Q Drive Safety: cảnh báo ngủ gật, mất tập trung, tự gửi SMS SOS kèm vị trí khi va chạm. Chạy được cả khi mất internet. Miễn phí cho tài xế.">
+<meta name="description" content="Q Drive Safety: cảnh báo ngủ gật kể cả khi không có internet, tự gửi SMS SOS kèm vị trí khi va chạm hoặc ngủ gật. Miễn phí cho tài xế.">
 <meta property="og:title" content="Q Drive Safety – Cảnh báo ngủ gật">
-<meta property="og:description" content="Trợ lý lái xe an toàn cho người Việt. Miễn phí.">
+<meta property="og:description" content="Trợ lý lái xe an toàn cho tài xế Việt. Miễn phí.">
 <style>
 :root{--ink:#0c2036;--gold:#ffcb23;--mint:#64ebc1;--cool:#bacddd;--card:#11263a}
 *{box-sizing:border-box}
@@ -23,6 +23,7 @@ h1 small{display:block;color:var(--gold);font-size:17px;margin-top:4px}
 .ver{text-align:center;color:var(--cool);font-size:13px;margin:8px 0 26px}
 h2{font-size:19px;margin:28px 0 10px}
 .f{display:flex;gap:12px;align-items:flex-start;background:var(--card);border-radius:14px;padding:13px;margin:9px 0}
+.f.big{border:1.5px solid var(--c)}
 .f b{display:block;font-size:16px}
 .f span{color:var(--cool);font-size:14px}
 .dot{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:var(--ink);font-size:15px}
@@ -35,16 +36,16 @@ footer a{color:var(--gold);font-weight:700;text-decoration:none}
 </style>
 </head>
 <body><div class="wrap">
-<div class="top"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"><circle cx="54" cy="54" r="54" fill="#FFCB23"/><g transform="translate(20,21) scale(0.66)"><path fill="#0C2036" d="M14,48 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/><path fill="#0C2036" d="M58,64 L74,64 L88,82 Q90,85 86,85 L73,85 Z"/><path fill="#FFCB23" d="M20,48 Q47.5,11 76,48 Q47.5,85 20,48Z"/><path fill="#0C2036" d="M35.3,48 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 Z"/><path fill="#FFCB23" d="M48.7,43.1 a3.9,3.9 0 1,0 7.8,0 a3.9,3.9 0 1,0 -7.8,0 Z"/></g></svg></span><h1>Q Drive Safety<small>Cảnh báo ngủ gật cho tài xế</small></h1></div>
+<div class="top"><span class="ic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108"> <circle cx="54" cy="54" r="54" fill="#FFCB23"/> <g transform="translate(20,21) scale(0.66)"> <path fill="#0C2036" d="M14,48 a34,34 0 1,0 68,0 a34,34 0 1,0 -68,0 Z"/> <path fill="#0C2036" d="M58,64 L74,64 L88,82 Q90,85 86,85 L73,85 Z"/> <path fill="#FFCB23" d="M20,48 Q47.5,11 76,48 Q47.5,85 20,48Z"/> <path fill="#0C2036" d="M35.3,48 a12.7,12.7 0 1,0 25.4,0 a12.7,12.7 0 1,0 -25.4,0 Z"/> <path fill="#FFCB23" d="M48.7,43.1 a3.9,3.9 0 1,0 7.8,0 a3.9,3.9 0 1,0 -7.8,0 Z"/> </g></svg></span><h1>Q Drive Safety<small>Cảnh báo ngủ gật cho tài xế</small></h1></div>
 <span class="free">MIỄN PHÍ</span>
-<p class="lead">Trợ lý lái xe an toàn cho người Việt. Camera điện thoại theo dõi mắt tài xế, báo ngay khi buồn ngủ, chạy được <b>cả khi mất internet</b>.</p>
+<p class="lead">Trợ lý lái xe an toàn cho tài xế Việt. Camera điện thoại theo dõi mắt tài xế, báo ngay khi buồn ngủ, chạy được <b>cả khi không có internet</b>.</p>
 <a class="btn" id="dl" href="https://drive.usercontent.google.com/download?id=1Y-XHyr3BW5rx4i5RorbVXjsSs101ra1T&export=download&confirm=t">⬇ Tải bản mới nhất</a>
-<div class="ver">Phiên bản <span id="v">0.6.5</span> • Android 8.0 trở lên • ~66 MB</div>
-<h2>Tính năng nổi bật</h2>
-<div class="f"><div class="dot" style="background:#ff6b6b">SOS</div><div><b>Va chạm mạnh hoặc xòe tay: SMS cho người thân</b><span>Tự gửi vị trí GPS và link bản đồ. Gặp nguy, xòe bàn tay trước camera 2 giây là gọi cứu. Có đếm ngược để kịp hủy nếu bấm nhầm.</span></div></div>
-<div class="f"><div class="dot" style="background:var(--mint)">👍</div><div><b>Giơ ngón cái hoặc nói “Tôi ổn”</b><span>Tắt báo nhầm không cần chạm vào điện thoại, kể cả khi xe ồn hay máy để xa.</span></div></div>
-<div class="f"><div class="dot" style="background:var(--gold)">Zz</div><div><b>Cảnh báo ngủ gật, mất tập trung, cầm điện thoại</b><span>Báo bằng giọng nói tiếng Việt. Nhắc nghỉ sau một quãng lái liên tục.</span></div></div>
-<div class="f"><div class="dot" style="background:#6fb6ff">🔒</div><div><b>Tự nhắc thắt dây an toàn</b><span>Đầu mỗi chuyến, chưa thấy dây an toàn thì app nhắc bằng giọng nói.</span></div></div>
+<div class="ver">Phiên bản <span id="v">0.6.6</span> • Android 8.0 trở lên • ~66 MB</div>
+<h2>Tính năng đặc biệt</h2>
+<div class="f big" style="--c:var(--gold)"><div class="dot" style="background:var(--gold)">Zz</div><div><b>1. Cảnh báo ngủ gật, kể cả khi không có internet</b><span>Camera theo dõi mắt, ngáp, gật đầu. Báo ngay bằng giọng nói tiếng Việt và chuông.</span></div></div>
+<div class="f big" style="--c:#ff6b6b"><div class="dot" style="background:#ff6b6b">SOS</div><div><b>2. SOS tự gửi SMS cho người thân</b><span>Khi va chạm mạnh hoặc tài xế ngủ gật quá 15 giây, hệ thống tự gửi kèm vị trí GPS, link Google Maps và hình ảnh lúc tài xế ngủ gật. Có đếm ngược để kịp hủy nếu báo nhầm.</span></div></div>
+<div class="f"><div class="dot" style="background:#6fb6ff">!</div><div><b>3. Nhắc mất tập trung và dây an toàn</b><span>Nhìn điện thoại, quay đi lâu hay chưa thắt dây an toàn: app nhắc ngay.</span></div></div>
+<div class="f"><div class="dot" style="background:var(--mint)">👍</div><div><b>4. Điều khiển bằng giọng nói và cử chỉ tay</b><span>Nói “Tôi ổn” hoặc giơ ngón cái để tắt báo, xòe tay để gọi SOS. Không cần chạm vào điện thoại.</span></div></div>
 <div class="f"><div class="dot" style="background:#c9a6ff">GPS</div><div><b>Lưu hành trình</b><span>Xem lại quãng đường, thời gian lái và số lần cảnh báo của từng chuyến.</span></div></div>
 <h2>Cách cài đặt</h2>
 <ol>
